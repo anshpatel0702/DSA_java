@@ -355,6 +355,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/anshpatel0702/DSA_java/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anshpatel0702/DSA_java/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anshpatel0702/DSA_java/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anshpatel0702/DSA_java/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
