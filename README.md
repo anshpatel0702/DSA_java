@@ -49,6 +49,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/anshpatel0702/DSA_java/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/anshpatel0702/DSA_java/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
+| [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anshpatel0702/DSA_java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anshpatel0702/DSA_java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anshpatel0702/DSA_java/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -114,6 +115,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0696-count-binary-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/0696-count-binary-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/anshpatel0702/DSA_java/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anshpatel0702/DSA_java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anshpatel0702/DSA_java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
@@ -131,6 +133,7 @@
 | [0229-majority-element-ii](https://github.com/anshpatel0702/DSA_java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/anshpatel0702/DSA_java/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/anshpatel0702/DSA_java/tree/master/0451-sort-characters-by-frequency) |
+| [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshpatel0702/DSA_java/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
