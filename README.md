@@ -48,6 +48,7 @@
 | [0493-reverse-pairs](https://github.com/anshpatel0702/DSA_java/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anshpatel0702/DSA_java/tree/master/0560-subarray-sum-equals-k) |
+| [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/anshpatel0702/DSA_java/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
@@ -282,6 +283,7 @@
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
 ## Recursion
 |  |
 | ------- |
