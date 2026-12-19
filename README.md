@@ -45,6 +45,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/anshpatel0702/DSA_java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/anshpatel0702/DSA_java/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/anshpatel0702/DSA_java/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0540-single-element-in-a-sorted-array) |
@@ -136,6 +137,7 @@
 | [0217-contains-duplicate](https://github.com/anshpatel0702/DSA_java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anshpatel0702/DSA_java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/anshpatel0702/DSA_java/tree/master/0242-valid-anagram) |
+| [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/anshpatel0702/DSA_java/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
@@ -171,6 +173,7 @@
 | [0152-maximum-product-subarray](https://github.com/anshpatel0702/DSA_java/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/anshpatel0702/DSA_java/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/anshpatel0702/DSA_java/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 ## Simulation
@@ -286,6 +289,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/anshpatel0702/DSA_java/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
 ## Recursion
