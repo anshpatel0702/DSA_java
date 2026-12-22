@@ -504,5 +504,6 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
