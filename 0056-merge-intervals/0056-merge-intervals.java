@@ -1,26 +1,18 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
         Arrays.sort(intervals, (a,b) -> Integer.compare(a[0],b[0]));
-        List<List<Integer>> merge=new ArrayList<>();
+        List<int []> merge=new ArrayList<>();
 
-        for(int[] a: intervals){
-            if(merge.isEmpty() || merge.get(merge.size()-1).get(1) < a[0]){
-                merge.add(Arrays.asList(a[0],a[1]));
+        for(int i=0;i<intervals.length;i++){
+            if(merge.isEmpty() || merge.get(merge.size()-1)[1] < intervals[i][0]){
+                merge.add( intervals[i]);
             }
             else{
                 int last=merge.size()-1;
-                int max=Math.max(merge.get(last).get(1),a[1]);
-                merge.get(last).set(1,max);
+                merge.get(last)[1]=Math.max(merge.get(last)[1],intervals[i][1]);
 
             }
         }
-         int[][] ans = new int[merge.size()][2];
-
-        for (int i = 0; i < merge.size(); i++) {
-            ans[i][0] = merge.get(i).get(0);
-            ans[i][1] = merge.get(i).get(1);
-        }
-
-        return ans;
+       return merge.toArray(new int[merge.size()][]);
     }
 }
