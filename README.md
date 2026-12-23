@@ -71,6 +71,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshpatel0702/DSA_java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anshpatel0702/DSA_java/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anshpatel0702/DSA_java/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/anshpatel0702/DSA_java/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anshpatel0702/DSA_java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -127,6 +128,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshpatel0702/DSA_java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anshpatel0702/DSA_java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anshpatel0702/DSA_java/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
 ## Sorting
 |  |
@@ -146,6 +148,7 @@
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshpatel0702/DSA_java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
@@ -215,6 +218,7 @@
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/anshpatel0702/DSA_java/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/anshpatel0702/DSA_java/tree/master/1480-running-sum-of-1d-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Math
 |  |
 | ------- |
@@ -298,6 +302,7 @@
 | [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
@@ -413,6 +418,7 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/anshpatel0702/DSA_java/tree/master/0451-sort-characters-by-frequency) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bucket Sort
 |  |
 | ------- |
