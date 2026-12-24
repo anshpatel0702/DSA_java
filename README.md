@@ -184,6 +184,7 @@
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/anshpatel0702/DSA_java/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/anshpatel0702/DSA_java/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 ## Simulation
 |  |
@@ -301,6 +302,7 @@
 | [0410-split-array-largest-sum](https://github.com/anshpatel0702/DSA_java/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/anshpatel0702/DSA_java/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -359,6 +361,7 @@
 | [0020-valid-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/0020-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/anshpatel0702/DSA_java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/anshpatel0702/DSA_java/tree/master/0234-palindrome-linked-list) |
+| [0678-valid-parenthesis-string](https://github.com/anshpatel0702/DSA_java/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## String
@@ -383,6 +386,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/anshpatel0702/DSA_java/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/anshpatel0702/DSA_java/tree/master/0451-sort-characters-by-frequency) |
+| [0678-valid-parenthesis-string](https://github.com/anshpatel0702/DSA_java/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/anshpatel0702/DSA_java/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1021-remove-outermost-parentheses) |
@@ -400,6 +404,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/0022-generate-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/anshpatel0702/DSA_java/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Trie
