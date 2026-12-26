@@ -77,6 +77,7 @@
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/anshpatel0702/DSA_java/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anshpatel0702/DSA_java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [1512-number-of-good-pairs](https://github.com/anshpatel0702/DSA_java/tree/master/1512-number-of-good-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -152,6 +154,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshpatel0702/DSA_java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -201,6 +204,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/anshpatel0702/DSA_java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
