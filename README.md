@@ -205,6 +205,7 @@
 | [2562-find-the-array-concatenation-value](https://github.com/anshpatel0702/DSA_java/tree/master/2562-find-the-array-concatenation-value) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anshpatel0702/DSA_java/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
@@ -263,6 +264,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anshpatel0702/DSA_java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/anshpatel0702/DSA_java/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/anshpatel0702/DSA_java/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/anshpatel0702/DSA_java/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -409,6 +411,7 @@
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anshpatel0702/DSA_java/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/anshpatel0702/DSA_java/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
