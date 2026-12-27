@@ -241,6 +241,7 @@
 | [0069-sqrtx](https://github.com/anshpatel0702/DSA_java/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/anshpatel0702/DSA_java/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anshpatel0702/DSA_java/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/anshpatel0702/DSA_java/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/anshpatel0702/DSA_java/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/anshpatel0702/DSA_java/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/anshpatel0702/DSA_java/tree/master/0371-sum-of-two-integers) |
@@ -531,4 +532,8 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anshpatel0702/DSA_java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
