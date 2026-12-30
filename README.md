@@ -53,6 +53,7 @@
 | [0493-reverse-pairs](https://github.com/anshpatel0702/DSA_java/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anshpatel0702/DSA_java/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/anshpatel0702/DSA_java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/anshpatel0702/DSA_java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/anshpatel0702/DSA_java/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
@@ -151,6 +152,7 @@
 | [0435-non-overlapping-intervals](https://github.com/anshpatel0702/DSA_java/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/anshpatel0702/DSA_java/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/anshpatel0702/DSA_java/tree/master/0455-assign-cookies) |
+| [0628-maximum-product-of-three-numbers](https://github.com/anshpatel0702/DSA_java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshpatel0702/DSA_java/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshpatel0702/DSA_java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anshpatel0702/DSA_java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -250,6 +252,7 @@
 | [0412-fizz-buzz](https://github.com/anshpatel0702/DSA_java/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/anshpatel0702/DSA_java/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/anshpatel0702/DSA_java/tree/master/0509-fibonacci-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/anshpatel0702/DSA_java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/anshpatel0702/DSA_java/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anshpatel0702/DSA_java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
