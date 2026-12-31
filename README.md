@@ -245,6 +245,7 @@
 | [0069-sqrtx](https://github.com/anshpatel0702/DSA_java/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/anshpatel0702/DSA_java/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anshpatel0702/DSA_java/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/anshpatel0702/DSA_java/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/anshpatel0702/DSA_java/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/anshpatel0702/DSA_java/tree/master/0342-power-of-four) |
@@ -505,10 +506,12 @@
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/anshpatel0702/DSA_java/tree/master/0877-stone-game) |
 ## Zero-Sum Game
 |  |
@@ -544,5 +547,14 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/anshpatel0702/DSA_java/tree/master/0319-bulb-switcher) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anshpatel0702/DSA_java/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
