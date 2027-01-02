@@ -102,6 +102,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/anshpatel0702/DSA_java/tree/master/0560-subarray-sum-equals-k) |
 | [1512-number-of-good-pairs](https://github.com/anshpatel0702/DSA_java/tree/master/1512-number-of-good-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/1796-second-largest-digit-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anshpatel0702/DSA_java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/anshpatel0702/DSA_java/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -410,6 +411,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshpatel0702/DSA_java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anshpatel0702/DSA_java/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/anshpatel0702/DSA_java/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/anshpatel0702/DSA_java/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anshpatel0702/DSA_java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anshpatel0702/DSA_java/tree/master/2011-final-value-of-variable-after-performing-operations) |
